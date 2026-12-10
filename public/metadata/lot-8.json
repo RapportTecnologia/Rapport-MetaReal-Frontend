@@ -1,0 +1,23 @@
+{
+  "name": "MetaReal Eusébio Garden · Lote B03",
+  "description": "Certificado digital demonstrativo. Este lote é fictício e o NFT não representa propriedade imobiliária.",
+  "image": "https://rapporttecnologia.github.io/Rapport-MetaReal/assets/garden.webp",
+  "attributes": [
+    {
+      "trait_type": "Empreendimento",
+      "value": "MetaReal Eusébio Garden"
+    },
+    {
+      "trait_type": "Lote",
+      "value": "B03"
+    },
+    {
+      "trait_type": "Área (m²)",
+      "value": 900
+    },
+    {
+      "trait_type": "Ambiente",
+      "value": "Demonstração"
+    }
+  ]
+}
