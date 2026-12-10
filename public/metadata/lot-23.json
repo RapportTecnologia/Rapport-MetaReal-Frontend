@@ -1,0 +1,23 @@
+{
+  "name": "MetaReal Aquiraz Ocean Village · Lote A03",
+  "description": "Certificado digital demonstrativo. Este lote é fictício e o NFT não representa propriedade imobiliária.",
+  "image": "https://rapporttecnologia.github.io/Rapport-MetaReal/assets/ocean.webp",
+  "attributes": [
+    {
+      "trait_type": "Empreendimento",
+      "value": "MetaReal Aquiraz Ocean Village"
+    },
+    {
+      "trait_type": "Lote",
+      "value": "A03"
+    },
+    {
+      "trait_type": "Área (m²)",
+      "value": 864
+    },
+    {
+      "trait_type": "Ambiente",
+      "value": "Demonstração"
+    }
+  ]
+}

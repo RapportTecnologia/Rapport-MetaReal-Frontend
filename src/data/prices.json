@@ -1,0 +1,20 @@
+{
+  "finish": {
+    "Convencional": 220000,
+    "Superior": 280000,
+    "Alto padrão": 420000,
+    "Luxo": 600000
+  },
+  "extra": {
+    "pool": 4500000,
+    "solar": 2800000,
+    "smart": 1800000,
+    "garden": 1500000,
+    "gourmet": 3500000,
+    "charger": 750000,
+    "balcony": 1400000,
+    "garage": 1250000
+  },
+  "cladding": { "Reboco": 0, "Madeira": 1850000, "Pedra": 2600000 },
+  "roof": { "Plana": 0, "Inclinada": 1200000 }
+}
