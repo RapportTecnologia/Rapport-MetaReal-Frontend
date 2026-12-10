@@ -1,5 +1,5 @@
 import { writeFileSync, mkdirSync } from "node:fs";
-const root = "https://rapporttecnologia.github.io/Rapport-MetaReal/";
+const root = "https://rapport.tec.br/Rapport-MetaReal/";
 mkdirSync("public/metadata", { recursive: true });
 for (let id = 1; id <= 40; id++) {
   const i = (id - 1) % 20,
