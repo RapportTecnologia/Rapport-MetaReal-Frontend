@@ -88,6 +88,6 @@ test("entra no mapa automaticamente quando WebGL está indisponível", async ({
   );
   await page.getByRole("button", { name: "Maquete 3D" }).click();
   await expect(
-    page.getByRole("button", { name: "Lote A01 · Disponível" }),
+    page.getByRole("button", { name: "Lote A03 · Disponível" }),
   ).toBeVisible();
 });
