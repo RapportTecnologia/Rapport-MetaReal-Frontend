@@ -8,6 +8,10 @@ Com Node 22 LTS, use `npm ci` e `npm run dev`. Abra o caminho `/Rapport-MetaReal
 
 Valide com `npm run lint`, `npm test`, `npm run build`, `npx playwright install chromium` e `npm run test:e2e`. O teste de ponta a ponta visita a planta 2D, emite os dois certificados e recarrega a carteira. A variável opcional PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH seleciona um Chromium já instalado.
 
+## Analytics
+
+O `index.html` reutiliza a Google tag `G-MRDTQXT5RY` do site institucional, carregada de forma assíncrona. A configuração padrão registra a visualização inicial e pode usar cookies conforme as configurações da propriedade Google Analytics. Não há eventos personalizados de carteira, patrimônio ou projetos. A medição depende da rede e pode ser bloqueada pelo navegador; isso não impede o uso da aplicação. O teste `tests/analytics.test.ts` valida a inicialização sem acessar o Google.
+
 ## Dados, gráficos e rede
 
 - src/data mantém o catálogo e a tabela de preços em centavos. src/domain inclui validação, serialização canônica, hash e orçamento.

@@ -1,4 +1,8 @@
 import { test, expect } from "@playwright/test";
+test.beforeEach(async ({ context }) => {
+  await context.route("https://www.googletagmanager.com/**", (route) => route.abort());
+  await context.route("https://**google-analytics.com/**", (route) => route.abort());
+});
 test("da visita 2D ao Project NFT com persistência e rotas de Pages", async ({
   page,
 }) => {
